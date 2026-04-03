@@ -1,0 +1,12 @@
+# ~/Documents/tech/obsidian-sync/.gitignore
+
+# Ignore any local log files
+*.log
+
+# Ignore Mac system files
+.DS_Store
+
+# If you ever decide to move the scripts folder to the root, 
+# you can explicitly ignore any data folders you accidentally create
+data/
+temp/
